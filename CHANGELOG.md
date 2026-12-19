@@ -1,6 +1,9 @@
 # Changelog
 
-## 2026.12.16-1
+## 2026.12.18-1
+
+- Update Hermes Agent to [v1.0.7](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7).
+
 
 - Update Hermes Agent to [v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6).
 
