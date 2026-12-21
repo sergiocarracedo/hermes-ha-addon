@@ -1,7 +1,7 @@
 ARG BUILD_VERSION
 ARG BUILD_ARCH
 ARG HIMALAYA_VERSION=2.2.1
-FROM nousresearch/hermes-agent:v1.0.7
+FROM nousresearch/hermes-agent:v1.0.8
 
 ARG BUILD_VERSION
 ARG BUILD_ARCH
